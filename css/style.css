@@ -625,6 +625,10 @@ tfoot :is(th, td) { border-top: 1px solid var(--black); }
 }
 
 @media (max-width: 575.98px) {
+  body { font-size: 1rem; }
+  main > section, main > aside { padding: 2.5rem 0; }
+  table { font-size: 0.9rem; }
+  th, td { padding: 0.4rem 0.5rem; }
   .gallery { flex-direction: column; }
   .photo, .portraits .photo { flex-basis: auto; max-width: none; }
   #storia article p, #presentazione { text-align: left; }
