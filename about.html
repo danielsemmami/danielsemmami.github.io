@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Daniel Semmami">
+  <title>Chi sono - Daniel Semmami</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="page-about">
+  <nav class="navbar navbar-expand-md site-nav" aria-label="Navigazione principale">
+    <div class="container">
+      <a class="navbar-brand brand" href="index.html" title="Torna alla home">
+        <span class="brand-card" aria-hidden="true">SD</span>Daniel Semmami
+      </a>
+      <input type="checkbox" id="menu-toggle" class="menu-toggle visually-hidden" aria-label="Menu">
+      <label for="menu-toggle" class="navbar-toggler burger" title="Apri o chiudi il menu"><span></span><span></span><span></span></label>
+      <div class="collapse navbar-collapse" id="menu">
+        <h2 class="visually-hidden">Accedi alle altre pagine</h2>
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html" title="Pagina iniziale">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="about.html" title="Informazioni su di me">Chi sono</a>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="university.html" title="Esami e Appunti">Appunti e carriera</a>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="contacts.html" title="Scrivimi un messaggio">Contatti</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <h1>Chi sono: un po' su di me</h1>
+      <p class="subtitle">Molti numeri, una storia difficile e ciò che mi ha dato una seconda vita.</p>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="dati" class="narrow">
+      <p class="cmd">$ whoami</p>
+      <h2>Il mio profilo</h2>
+      <div class="gallery portraits">
+        <figure class="photo">
+          <img src="img/me2.jpeg" alt="Io e Fiocchetta">
+          <figcaption>Io e Fiocchetta</figcaption>
+        </figure>
+        <figure class="photo">
+          <img src="img/me3.jpeg" alt="Foto di me">
+        </figure>
+        <figure class="photo">
+          <img src="img/me4.jpeg" alt="Io con un pinguino (mi somiglia)">
+          <figcaption>Con un pinguino (mi somiglia)</figcaption>
+        </figure>
+      </div>
+
+      <table class="info-table">
+        <caption>Dati personali</caption>
+        <tr>
+          <th>Nome e cognome</th>
+          <td>Daniel Semmami</td>
+        </tr>
+        <tr>
+          <th>Data e luogo di nascita</th>
+          <td>12/07/2005 Bologna</td>
+        </tr>
+        <tr>
+          <th>Residenza</th>
+          <td>Marzabotto (BO)</td>
+        </tr>
+        <tr>
+          <th>Età</th>
+          <td>21 anni</td>
+        </tr>
+        <tr>
+          <th>Università</th>
+          <td>Alma Mater Studiorum - Università di Bologna</td>
+        </tr>
+        <tr>
+          <th>Corso di laurea</th>
+          <td>Informatica (Codice 6640)</td>
+        </tr>
+      </table>
+
+      <div class="jump-links text-center fst-italic">Salta a:
+        <a href="#storia">La mia storia in breve</a>,
+        <a href="#annate">Olimpiadi della matematica</a>,
+        <a href="#odierno">Cosa faccio ad oggi</a>.
+      </div>
+    </section>
+
+    <section id="studi" class="narrow band">
+      <p class="cmd">$ history</p>
+      <h2>Il mio percorso di studi</h2>
+      <table>
+        <caption>Scuole frequentate</caption>
+        <thead>
+          <tr>
+            <th>Scuola</th>
+            <th>Anni</th>
+            <th>Valutazione</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>IC Giuseppe Dossetti - Marzabotto</td>
+            <td>2016-2018</td>
+            <td>9/10</td>
+          </tr>
+          <tr>
+            <td>ITIS Belluzzi-Fioravanti - Bologna</td>
+            <td>2019-2024</td>
+            <td>100/100</td>
+          </tr>
+          <tr>
+            <td>Università di Bologna, Informatica</td>
+            <td>2025 - oggi</td>
+            <td>In corso</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="passioni" class="narrow">
+      <h2>Le mie due grandi passioni (ormai una)</h2>
+      <ul>
+        <li><strong>Matematica</strong>: Racchiude tutto ciò che mi ha visto crescere e mi ha formato. Ho amato e amerò
+          sempre i giochi matematici, i conti e risolvere problemi.
+        </li>
+        <li><strong>Orienteering</strong>: Si tratta dello sport che più ho amato nella mia vita. La voglia di vincere,
+          di
+          visitare e scoprire posti nuovi, di muovermi, di avere grande competitività. Purtroppo l'ho abbandonato da
+          ormai tanto tempo, ma il solo pensiero mi fa ancora brillare gli occhi.
+        </li>
+      </ul>
+    </section>
+
+    <section id="storia" class="narrow">
+      <p class="cmd">$ cat storia.txt</p>
+      <h2>Come è nata la mia passione per la matematica</h2>
+
+      <article>
+        <p>Il mio rapporto con la matematica è cominciato quando avevo <strong>tre anni</strong> in un ospedale. Ricordo
+          che nonna stava male e io mi annoiavo senza muovermi o senza giocare. Andando in giro (già comunque
+          camminavo) l'occhio mi è caduto su una rivista scientifica per ragazzini che parlava di equazioni di secondo
+          grado (ahimè lo ricordo ancora) e da lì mi è scattato qualcosa in testa che avrei poi trasformato in un vero
+          e proprio sogno di vita. All'età di 6 anni sapevo già le radici quadrate di tutti i quadrati perfetti da 1 a
+          121 e ogni volta gli adulti che mi guardavano erano stupiti, come se percepissero che avessi qualcosa di
+          speciale. A 11 anni ho imparato a risolvere equazioni differenziali ordinarie molto semplici e a 16 anni ho
+          costruito la mia prima formalizzazione di un metodo di risoluzione degli integrali di frazioni algebriche
+          fratte a coefficienti reali.
+        </p>
+        <p>Il tutto in realtà nasce da una vera e propria necessità, ma per questo bisogna andare ai primi anni delle
+          elementari. Ero un ragazzo di una famiglia con il minimo indispensabile, facendo a volte i conti nel
+          sacrificare qualcosa; mio padre non c'era e mia madre era l'unico punto di riferimento. A scuola cercavo di
+          farmi un po' di amici, il mio gruppetto. Eravamo visti un po' come degli sfigatelli, da tutti quelli di
+          famiglia un po' più importante e da tutte le conoscenze un pelo più snob che ci circondavano. Spesso venivo
+          preso in giro perchè non avevo le cose all'ultima moda, non avevo oggetti costosi, non ero di buona
+          famiglia, ero metà marocchino, non piacevo agli altri e avevo (ma ho ancora) un neo piuttosto invisibile
+          sotto l'occhio sinistro: la chiamavano piccia e faceva ridere tutti, come se fosse una malattia. Facevo
+          fatica a integrarmi e a parlare con le persone. L'unica cosa su cui facevo affidamento erano le lezioni,
+          perchè i maestri sono bravi e non ti giudicano. Ti fanno sentire allo stesso livello di tutti gli altri, e
+          forse era solo ciò di cui avevo bisogno. Mi ricordo che andavo bene in tutte le materie, mi piaceva seguire
+          e tutto mi prendeva. Ho sempre trovato affascinante imparare qualcosa di nuovo, convinto che prima o poi mi
+          sarebbe servito. Ero però, casualmente o no, particolarmente bravo in matematica. I conti mi sono sempre
+          piaciuti, magari mamma aveva bisogno di fare delle misure per la casa, o di capire se i soldi che avevamo
+          sarebbero bastati per prendere quel prodotto in offerta e fare una buona cena tutti insieme. Amavo una
+          attività in particolare a scuola: le tabelline. Il maestro William chiedeva casualmente la tabellina del x a
+          qualcuno e lui la diceva. Quando capitava a me, le cose mi venivano estremamente facili e le dicevo a una
+          velocità estremamente elevata per essere solo un bambino. Sembravo una macchinetta e tutti gli altri
+          compagni mi guardavano. Quando capitava il momento delle verifiche ero sempre il primo a consegnare e lo
+          facevo dopo 10/15 minuti, quando tutti gli altri ci mettevano 45/50 minuti. Prendevo sempre 10. Alla
+          ricreazione mi mettevo con l'altro genietto della classe, Frej, e facevamo le gare a chi faceva i conti più
+          velocemente. Tutti ci guardavano e ci ammiravano, consapevoli che non avrebbero neanche lontanamente
+          replicato un quarto del nostro operato. I miei compagni mi fermavano e mi chiedevano come facessi, se
+          potessi insegnare a loro come farlo così bene e così velocemente. I miei rapporti umani con i più fighi
+          della classe si limitavano a questo, e tolto questa entusiasmante interazione il tutto finiva poi in
+          silenzio e in sconsiderazione all'uscita da scuola.
+        </p>
+        <p>Mano a mano che andavamo avanti diventavo sempre più bravo e le persone mi guardavano sempre con più
+          interesse, perchè ero quello che prendeva sempre 10, perchè nei lavori di gruppo con le tesserine della
+          Staedtler (andavano molto quando eravamo piccoli) io rispondevo sempre bene e ne facevo vincere di più. Mi
+          sentivo allora più visto, non più invisibile; un muro di comunicazione e pregiudizio sempre più sottile che
+          separava me e gli altri. Da lì in poi sono sempre stato visto come più bravo e gli amici sono aumentati, le
+          voci giravano, anche a casa degli altri ero diventato più il benvenuto; un po' atroce per un bimbo
+          innocente. Sapendo che essere bravo in matematica portava a tutto questo mi sono impegnato sempre di più,
+          non ho mai chiesto un aiuto a casa, non ho mai usato un AI o un computer per fare gli esercizi. Facevo tutto
+          con la mia testa e la fame nell'inseguire qualcosa che mi portasse a non essere solo. Dalle superiori in poi
+          sono diventato molto più apprezzato, sono maturato molto, sono cambiato come persona, ho sempre fatto di
+          tutto farina del mio sacco.
+        </p>
+        <p>La matematica mi ha salvato quando ero piccolino e nessuno voleva parlare con me. Mi ha implicitamente
+          salvato
+          quando non avevo amici e nel cortile a ricreazione mi mettevo in un angolino del giardino col bastone
+          trovato per terra da solo a cercare i lombrichi. Mi ha aiutato quando ogni giorno Nicola mi chiamava "Daniel
+          piccia" e tutti ridevano. Mi ha salvato quando durante il covid sono rimasto senza amici chiuso in casa e
+          nessuno voleva parlare con me. Mi ha salvato perchè sapevo che, nonostante tutto, in qualunque modo
+          sarebbero potute andare male le cose, avevo sempre un posto in cui sfogarmi; qualcosa che non mi giudicasse,
+          un punto fisso, un mondo magico, dove sentirmi per una volta io e per sentirmi un pò parte di qualcosa.
+          Grazie alla matematica ho trovato il mio posto nel mondo e non saprei oggi che fine avrei fatto se questa
+          non fosse mai entrata nella mai vita. Non saprei come avrei fatto in quelle notti insonni quando le lacrime
+          bagnavano il foglio fino a renderlo esanime e strapparsi, quando non riuscivo a parlarne neanche alla mia
+          famiglia (e tutt'oggi a distanza di 7 anni non lo sa), quando un rapporto umano era così raro e il mio più
+          grande desiderio era fare correre il tempo. Quanto tempo ho perso per trovare il mio posto nel mondo.
+        </p>
+        <p>In realtà non è oro tutto ciò che luccica, non è sempre comodo l'altro lato della medaglia. Essere questo mi
+          ha fatto pesare sempre le aspettative degli altri. Più diventavo bravo e più sentivo che gli altri
+          pretendessero da me. Mi avrebbero ancora parlato se alla verifica dopo avessi preso 5 e non 10? Il peso
+          delle aspettative è diventato sempre più grande e mi ha sempre schiacciato. Arrivare alle semifinali
+          italiane di giochi matematici è un grande vanto e mi fa onore, ma se faccio schifo poi a chi lo dirò? Mi
+          dovrò nascondere. Chiunque facesse il tifo per me magari sarebbe stato deluso? E se un giorno scoprissi di
+          aver buttato le mie occasioni migliori per diventare GRANDE ed essere il migliore, e mi accorgessi di non
+          poter più fare niente? E se a quella verifica non avessi preso più di tutti? E se non avessi vinto la gara?
+          E se tutto ciò che faccio fosse vano? Ho passato la mia vita sapendo che avrei potuto sempre fare di più,
+          che se avessi fatto un risultato scarso sarei stato un fallimento, mentre fare tutto bene mi avrebbe
+          etichettato come "chi ha fatto il suo dovere".
+        </p>
+        <p>Ad oggi rifarei tutto da 0, tutto meglio, con la consapevolezza che la Matematica mi ha reso un uomo, mi ha
+          dato un'identità e mi ha salvato dall'abisso, ma che mi ha condannato per sempre a una visione cupa e
+          mediocre del risultato, che se non lascio il segno allora avrò fallito. Se non sarò sui libri e se il mio
+          nome non sarà il migliore sulle classifiche allora avrò fallito. Se mi accontenterò di una vita mediocre e
+          tranquilla allora avrò fallito. Se a 70 anni penserò di averlo fatto bene allora avrò fallito. Perchè alla
+          fine viviamo sempre in attesa di qualcosa; del natale, di quell'esame, che arrivi sera per riposarsi, che
+          arrivi il fine settimana, che si diventi grandi, che si inizi a lavorare, che arrivino le ferie, che si vada
+          in pensione e che si ponga fine alle sofferenze. Un giorno le nostre famiglie moriranno, i nostri amici e i
+          nostri animali pure, le nostre idee e i nostri sentimenti altrettanto. E allora se non posso vivere
+          eternamente nei ricordi di qualcuno, cercherò di farlo indelebilmente sull'inchiostro e su qualcosa che
+          possa essere di grande impatto e di grande impresa per chi verrà dopo, se mai qualcuno verrà. E allora io
+          non lo faccio per me stesso, non è per egoismo, non è per un mio amico per dirgli che abbiamo vinto, non è
+          neppure per i miei per sembrare un bravo figlio, non lo faccio per status o per sembrare più ricco.
+        </p>
+        <div class="gallery boards">
+          <figure class="photo">
+            <img src="img/lav1.jpeg" alt="Cicli di permutazioni" loading="lazy">
+            <figcaption>Cicli di permutazioni</figcaption>
+          </figure>
+          <figure class="photo">
+            <img src="img/lav2.jpeg" alt="Omomorfismi tra gruppi" loading="lazy">
+            <figcaption>Omomorfismi tra gruppi</figcaption>
+          </figure>
+          <figure class="photo">
+            <img src="img/lav3.jpeg" alt="Algebra lineare" loading="lazy">
+            <figcaption>Algebra lineare</figcaption>
+          </figure>
+          <figure class="photo">
+            <img src="img/lav4.jpeg" alt="Gruppo simmetrico Sn" loading="lazy">
+            <figcaption>Gruppo simmetrico S<sub>n</sub></figcaption>
+          </figure>
+        </div>
+        <p class="gallery-note text-center fst-italic">Alcune serie di lavagne al dipartimento di matematica.</p>
+      </article>
+    </section>
+
+    <section id="annate" class="narrow blackboard">
+      <p class="cmd">$ ls ~/gare</p>
+      <h2>Le raccolte delle mie gare dove ho ottenuto i risultati migliori</h2>
+      <p>Durante la mia carriera scolastica mi sono appassionato ai problemi più intricati dei giochi matematici e ne ho
+        fatto un vero e proprio obiettivo di vita negli anni adolescenziali.<br> Qui raccolgo le prove delle edizioni
+        a cui ho partecipato, con un commento su un esercizio che più mi ha interessato per ciascuna.
+      </p>
+      <ul class="editions list-unstyled" aria-label="Vai a un'edizione">
+        <li><a href="#prova2017">2017</a></li>
+        <li><a href="#prova2018">2018</a></li>
+        <li><a href="#prova2019">2019</a></li>
+        <li><a href="#prova2022">2022</a></li>
+        <li><a href="#prova2023">2023</a></li>
+      </ul>
+
+      <article id="prova2017">
+        <h3>Edizione 2017</h3>
+        <h4>Semifinali italiane di giochi matematici: Centro PRISTEM - Top 30 di 5000</h4>
+        <p class="exercise"><strong>Esercizio:</strong> 9. Remando Remando</p>
+        <figure>
+          <img src="img/giochi17.png" alt="esercizio 9 prova 2017" width="300">
+        </figure>
+        <div class="proof">
+          <p><strong>Soluzione:</strong> La risposta è <b>30 minuti</b>.</p>
+
+          <p>Indichiamo con <i>v</i> la velocità di Nando in acqua ferma e con <i>c</i> la velocità della corrente del
+            fiume, entrambe in metri al minuto. Per ipotesi la forza con cui Nando rema, e quindi <i>v</i>, è sempre
+            la stessa. Nel lago non c&rsquo;è corrente: Nando percorre 1600 metri in 20 minuti, quindi 1600/20 = 80
+            m/min. Scendendo il fiume, la corrente si somma alla velocità di Nando, che percorre 1600 metri in 15
+            minuti:
+          </p>
+
+          <p class="equation"><i>v</i> + <i>c</i> = 1600/15 = 320/3 m/min.</p>
+
+          <p>Perciò la velocità della corrente è <i>c</i> = 320/3 &minus; 80 = 80/3 m/min. Risalendo il fiume, la
+            corrente si sottrae alla velocità di Nando, che quindi avanza a <i>v</i> &minus; <i>c</i> = 80 &minus;
+            80/3 = 160/3 m/min.
+          </p>
+
+          <p>Il tempo necessario per percorrere 1600 metri controcorrente è allora 1600 : (160/3) = 1600 &middot; 3/160
+            =
+            30 minuti.
+          </p>
+        </div>
+        <p><a href="giochi/2017.pdf#page=1" target="_blank" title="Apri la prova del 2017">Apri il PDF della prova del
+            2017</a>
+        </p>
+      </article>
+
+      <article id="prova2018">
+        <h3>Edizione 2018</h3>
+        <h4>Semifinali italiane di giochi matematici: Centro PRISTEM - Top 40 di 5000</h4>
+        <p class="exercise"><strong>Esercizio:</strong> 10. E via di questo passo</p>
+        <figure>
+          <img src="img/giochi18.png" alt="esercizio 10 prova 2018" width="300">
+        </figure>
+        <div class="proof">
+          <p><strong>Soluzione:</strong> La risposta è <b>3</b>.</p>
+
+          <p>Chiamiamo a1, a2, a3, ... i numeri scritti da Angelo. Sottraendo due somme di quattro numeri consecutivi,
+            che valgono entrambe 18, si ottiene a(n+4) = a(n): la successione è periodica di periodo 4. Quindi a3 = a7
+            = 4, e poiché 2018 = 4·504 + 2, il numero in 2018.esima posizione è a2. Dato che a1 + a2 + a3 + a4 = 18,
+            si ha a2 + a4 = 18 − 2 − 4 = 12, con a2 e a4 diversi tra loro, diversi da 2 e da 4, e compresi tra 2 e 9.
+            Le coppie possibili sono 3 e 9, oppure 5 e 7 (4 e 8 contiene il 4, 6 e 6 ha due numeri uguali), quindi a2
+            può valere 3, 5, 7 o 9. Il minimo è 3, ottenuto con 2, 3, 4, 9 ripetuti.
+          </p>
+        </div>
+        <p><a href="giochi/2018.pdf#page=1" target="_blank" title="Apri la prova del 2018">Apri il PDF della prova del
+            2018</a>
+        </p>
+      </article>
+
+      <article id="prova2019">
+        <h3>Edizione 2019</h3>
+        <h4>Giochi di Archimede, gare distrettuali - Top 25</h4>
+        <p class="exercise"><strong>Esercizio:</strong> 13. Cavalieri e Furfanti</p>
+        <figure>
+          <img src="img/giochi19.png" alt="Esercizio 13 prova 2019" height="70">
+        </figure>
+        <div class="proof">
+          <p><strong>Soluzione:</strong> La risposta è <b>27</b>. </p>
+
+          <p>Cominciamo con qualche osservazione di base. Non possono esserci solo Cavalieri al tavolo, perché
+            dovrebbero
+            sbagliarsi tutti e non solo 3 di loro. Se guardiamo un Furfante o, equivalentemente, un Cavaliere che
+            sbaglia, accanto a lui siedono o due Furfanti o due Cavalieri.
+          </p>
+
+          <p>Poiché ci sono almeno un Furfante e almeno un Cavaliere (in realtà almeno tre), c'è almeno un Furfante
+            seduto accanto ad un Cavaliere. In particolare i Furfanti (supponendo ce ne siano più di uno) non possono
+            essere seduti vicini, dal momento che quelli &ldquo;dentro&rdquo; il gruppo potrebbero mentire, ma quelli
+            sul bordo avrebbero un vicino Furfante e uno Cavaliere, il che è assurdo. Dunque i Furfanti siedono
+            isolati, circondati da Cavalieri.
+          </p>
+
+          <p>Di base, senza i cavalieri che sbagliano, avremmo dunque una successione di terzetti della forma
+            <i>CFC</i>.
+          </p>
+
+          <p>Facciamo ora entrare in gioco i Cavalieri che sbagliano. Essi possono inserirsi tra due Cavalieri (ad
+            esempio tra due terzetti consecutivi, ma non solo, se ce ne sono più di uno in seguito all'altro) oppure
+            tra due Furfanti, cioè &ldquo;eliminando&rdquo; un Cavaliere, nel momento in cui guardiamo due terzetti
+            consecutivi: <i>CFCCFC</i> può essere sostituito da <i>CF</i><i>C&#773;</i><i>FC</i>, in cui
+            <i>C&#773;</i> è il Cavaliere che si sbaglia. Nel primo caso il numero di persone al tavolo aumenta di 1,
+            nel secondo diminuisce di 1 (due Cavalieri vengono &ldquo;trasformati&rdquo; in un solo Cavaliere).
+          </p>
+
+          <p>Diciamo che ci sono <i>a</i> Cavalieri che si sbagliano del primo tipo, cioè che siedono tra Cavalieri e 3
+            &minus; <i>a</i> del secondo, cioè tra due Furfanti. Allora al tavolo sono seduti in 40 = <i>k</i>
+            &middot; 3 + <i>a</i> &minus; (3 &minus; <i>a</i>) = 3 &middot; (<i>k</i> &minus; 1) + 2 &middot;
+            <i>a</i>, con 0 &le; <i>a</i> &le; 3. Siccome 40 ha classe di resto 1 modulo 3, 2<i>a</i> ha classe di
+            resto 1 modulo 3, quindi <i>a</i> = 2. Questo significa che abbiamo due Cavalieri che si sbagliano
+            circondati da Cavalieri e uno circondato da Furfanti. Prima di considerare i Cavalieri che si sbagliano,
+            avevamo 39 persone sedute attorno al tavolo, di cui 26 Cavalieri e 13 Furfanti. Abbiamo aggiunto due
+            Cavalieri (che si sbagliano) seduti tra altri Cavalieri, portando il totale di Cavalieri a 28, dopodiché
+            il terzo Cavaliere che si sbaglia ha preso il posto di due Cavalieri seduti uno accanto all'altro e con
+            Furfanti a circondarli, cosa che ha ridotto il numero totale di Cavalieri a 27.
+          </p>
+        </div>
+        <p><a href="giochi/2019.pdf#page=1" target="_blank" title="Apri la prova del 2019">Apri il PDF della prova del
+            2019</a>
+        </p>
+      </article>
+
+      <article id="prova2022">
+        <h3>Edizione 2022</h3>
+        <h4>Giochi di Archimede, gare distrettuali - Top 100</h4>
+        <p class="exercise"><strong>Esercizio:</strong> 14. Una questione di interi</p>
+        <figure>
+          <img src="img/giochi22.png" alt="esercizio 14 prova 2022" height="30">
+        </figure>
+        <div class="proof">
+          <p><strong>Soluzione:</strong> La risposta è <b>6</b>.</p>
+          <p>Mostreremo che gli interi <i>n</i> voluti sono precisamente gli interi positivi dispari minori o uguali ad
+            11. Osserviamo che 2022 + 1/2 = 4045/2 e 25 + 1/2 = 51/2, per cui stiamo cercando gli interi positivi
+            <i>n</i> per i quali la frazione (4045<sup><i>n</i></sup> + 51<sup><i>n</i></sup>) / 2<sup><i>n</i></sup>
+            sia intera. Osserviamo intanto che se <i>n</i> = 2<i>k</i> è pari questo non accade mai: infatti il
+            numeratore è pari, ma non divisibile per 4, in quanto 4045<sup>2<i>k</i></sup> e 51<sup>2<i>k</i></sup>
+            lasciano entrambi resto 1 nella divisione per 4 (per dimostrare questo basta osservare che
+            4045<sup>2<i>k</i></sup> &minus; 1 = (4045<sup><i>k</i></sup> + 1)(4045<sup><i>k</i></sup> &minus; 1) è
+            prodotto di due numeri pari, e perciò è divisibile per 4; similmente per 51<sup>2<i>k</i></sup> &minus;
+            1), e quindi la loro somma lascia resto 2 nella divisione per 4. Quando <i>n</i> = 2<i>k</i> + 1 è
+            dispari, invece, possiamo usare la nota fattorizzazione per una somma di due potenze dispari di uguale
+            esponente per ottenere
+          </p>
+
+          <p class="equation">4045<sup>2<i>k</i>+1</sup> + 51<sup>2<i>k</i>+1</sup> = (4045 + 51) ...
+            (4045<sup>2<i>k</i></sup> &minus;
+            4045<sup>2<i>k</i>&minus;1</sup> ... 51 + ... &minus; 4045 ... 51<sup>2<i>k</i>&minus;1</sup> +
+            51<sup>2<i>k</i></sup>)
+          </p>
+
+          <p>Il numero nella seconda parentesi è la somma algebrica di 2<i>k</i> + 1 termini dispari, quindi è dispari.
+            Il prodotto appena scritto è quindi divisibile per 2<sup>2<i>k</i>+1</sup> se e solo se lo è 4045 + 51 =
+            4096 = 2<sup>12</sup>. Questo accade se e solo se 2<i>k</i> + 1 &le; 12, cioè per <i>k</i> = 0, 1, ..., 5,
+            valori che forniscono le 6 soluzioni volute.
+          </p>
+        </div>
+        <p><a href="giochi/2022.pdf#page=1" target="_blank" title="Apri la prova del 2022">Apri il PDF della prova del
+            2022</a>
+        </p>
+      </article>
+
+      <article id="prova2023">
+        <h3>Edizione 2023</h3>
+        <h4>Giochi di Archimede, gare distrettuali - Top 75</h4>
+        <p class="exercise"><strong>Esercizio:</strong> 11. Approssimazioni... Scorrette </p>
+        <figure>
+          <img src="img/giochi23.png" alt="esercizio 11 prova 2023" height="70">
+        </figure>
+        <div class="proof">
+          <p><strong>Soluzione:</strong> La risposta è <b>(C)</b>. </p>
+          <p>Occorre contare le coppie (<i>m</i>, <i>n</i>) tali che 314/100 &le; <i>m</i>/<i>n</i> &lt; 315/100.
+            Equivalentemente, che determinare quante sono le coppie (<i>m</i>, <i>n</i>) tali che 14/100 &le;
+            (<i>m</i> &minus; 3<i>n</i>)/<i>n</i> &lt; 15/100. Definiamo <i>k</i> = <i>m</i> &minus; 3<i>n</i> e
+            contiamo le coppie (<i>k</i>, <i>n</i>) tali che 14/100 &le; <i>k</i>/<i>n</i> &lt; 15/100. Poiché
+            <i>n</i> &lt; 100, <i>k</i> &lt; 15<i>n</i>/100 &lt; 15. Consideriamo, quindi, separatamente, i casi
+            <i>k</i> = 1, 2, &hellip;, 14. Per ogni tale <i>k</i>, riscrivendo le disuguaglianze, vogliamo contare
+            quanti sono gli interi <i>n</i> &lt; 100 tali che
+          </p>
+
+          <p class="equation">(100/15)<i>k</i> &lt; <i>n</i> &le; (100/14)<i>k</i>,</p>
+
+          <p>cioè</p>
+
+          <p class="equation">&minus;<i>k</i>/3 &lt; (<i>n</i> &minus; 7<i>k</i>) &le; <i>k</i>/7.</p>
+
+          <p>Dunque basta contare, per ciascuno di questi intervalli (&minus;<i>k</i>/3, <i>k</i>/7], quanti sono gli
+            interi che contiene. Per <i>k</i> = 1, 2, 3, &hellip;, 14 ne abbiamo rispettivamente 1, 1, 1, 2, 2, 2, 4,
+            4, 4, 4, 5, 5, 5, 6, 7. Tuttavia, per <i>k</i> = 14, non ci è consentito contare <i>n</i> = 100. Dunque la
+            risposta è 3 &middot; 1 + 3 &middot; 2 + 3 &middot; 4 + 3 &middot; 5 + 6 + 7 &minus; 1 = 48.
+          </p>
+
+          <p><i>Seconda soluzione.</i> Come sopra, vogliamo contare le coppie (<i>m</i>, <i>n</i>) tali che 314/100 &le;
+            <i>m</i>/<i>n</i> &lt; 315/100. Stiamo dunque contando il numero di punti a coordinate intere (<i>m</i>,
+            <i>n</i>) nel piano soggetti alle condizioni:
+          </p>
+
+          <p class="equation">314<i>n</i> &minus; 100<i>m</i> &le; 0, &nbsp;&nbsp;&nbsp;&nbsp; 315<i>n</i> &minus;
+            100<i>m</i> &gt; 0,
+            &nbsp;&nbsp;&nbsp;&nbsp; 0 &lt; <i>n</i> &lt; 100.
+          </p>
+
+          <p>I punti che soddisfano tali condizioni formano un triangolo di vertici <i>O</i> = (0, 0), <i>A</i> = (314,
+            100), <i>B</i> = (315, 100), incluso il segmento <i>OA</i>, ma esclusi gli altri due. I punti aventi
+            coordinate intere interni a un segmento che ha un vertice nell'origine sono i multipli della coppia di
+            coordinate dell'altro vertice, una volta ridotte ai minimi termini. Dunque per <i>OA</i> sono MCD(314,
+            100) &minus; 1 = 1, per <i>AB</i> sono MCD(315 &minus; 314, 100 &minus; 100) &minus; 1 = 0, per <i>OB</i>
+            sono MCD(315, 100) &minus; 1 = 4. Per il teorema di Pick sul triangolo <i>OAB</i>,
+          </p>
+
+          <p class="equation"><i>a</i> = <i>i</i> + <i>b</i>/2 &minus; 1,</p>
+
+          <p>dove <i>a</i> = 100 &middot; (315 &minus; 314)/2 è l'area di <i>OAB</i>, <i>i</i> è il numero di punti a
+            coordinate intere all'interno di <i>OAB</i> e <i>b</i> = 3 + 1 + 0 + 4 è il numero di punti a coordinate
+            intere sul bordo di <i>OAB</i>; perciò <i>i</i> = 47. La risposta è data dai punti interni a <i>OAB</i> e
+            quelli interni al segmento <i>OA</i>, cioè <i>i</i> + 1 = 48.
+          </p>
+        </div>
+        <p><a href="giochi/2023.pdf#page=1" target="_blank" title="Apri la prova del 2023">Apri il PDF della prova del
+            2023</a>
+        </p>
+      </article>
+    </section>
+
+    <section id="odierno" class="narrow band">
+      <p class="cmd">$ date</p>
+      <h2>E ad oggi? Ho abbandonato il mondo matematico e mi sono buttato solo sull'informatica?</h2>
+      <p>Ora che ho intrapreso il mondo informatico in realtà studio matematica più di prima. Sono estremamente
+        interessato a cercare pattern e potenziali insidie matematiche in tutto ciò che viene trattato nei corsi. In
+        particolare di omomorfismi e immersioni per mappe di Karnaugh, equivalenza di composizioni polinomiali, P vs
+        NP, integrazione via referenze, lattice cryptography.
+      </p>
+      <p>Oltre a tutto questo continuo a studiare temi di alto livello in matematica pura come la meccanica razionale,
+        la
+        topologia, la teoria degli schemi, la geometria algebrica, il calcolo tensoriale, la geometria proiettiva e i
+        matroidi.
+      </p>
+      <div id="galleria-studio" class="gallery">
+        <figure class="photo">
+          <img src="img/topologia.png" alt="Topologia generale" loading="lazy">
+          <figcaption>Topologia: rivestimenti</figcaption>
+        </figure>
+        <figure class="photo">
+          <img src="img/matroidi.png" alt="Matroidi" loading="lazy">
+          <figcaption>Definizione di matroide</figcaption>
+        </figure>
+        <figure class="photo">
+          <img src="img/schemi.png" alt="Teoria degli schemi" loading="lazy">
+          <figcaption>Esercizi su anelli noetheriani</figcaption>
+        </figure>
+        <figure class="photo">
+          <img src="img/proiettiva.png" alt="Geometria proiettiva" loading="lazy">
+          <figcaption>Teoria delle categorie</figcaption>
+        </figure>
+        <figure class="photo">
+          <img src="img/mcraz.png" alt="Meccanica razionale" loading="lazy">
+          <figcaption>Oscillazioni di sistemi di punti materiali</figcaption>
+        </figure>
+        <figure class="photo">
+          <img src="img/tensori.png" alt="Calcolo tensoriale" loading="lazy">
+          <figcaption>1-forme differenziali</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4 align-items-center footer-main">
+        <div class="col-12 col-lg-5">
+          <h2>Contatti</h2>
+          <dl class="footer-contacts">
+            <dt>Email</dt>
+            <dd><a href="mailto:daniel.semmami@studio.unibo.it">daniel.semmami@studio.unibo.it</a></dd>
+            <dt>Instagram</dt>
+            <dd><a href="https://www.instagram.com/danielsemmami" target="_blank" rel="noopener">@danielsemmami</a></dd>
+            <dt>Telegram</dt>
+            <dd><a href="https://t.me/danielsemmami" target="_blank" rel="noopener">t.me/danielsemmami</a></dd>
+            <dt>GitHub</dt>
+            <dd><a href="https://github.com/danielsemmami" target="_blank" rel="noopener">github.com/danielsemmami</a>
+            </dd>
+          </dl>
+        </div>
+        <figure class="col-12 col-lg-7 plot">
+          <svg viewBox="0 0 480 160" role="img" aria-label="Grafico della funzione sin(x)/x">
+            <path class="axis" d="M10 125 H470 M240 10 V150" />
+            <path class="curve" pathLength="1" d="M20 125 C29 129 38 134 48 134 S66 131 75 125 S93 113 102 112 S121 117 130 125 S148 144 158 146 S176 142 185 125 S203 83 213 61 S231 25 240 25 S258 40 268 61 S286 108 295 125 S313 149 322 146 S341 133 350 125 S368 111 378 112 S396 119 405 125 S423 135 432 134 S451 129 460 125" />
+          </svg>
+        </figure>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container d-flex flex-wrap justify-content-between gap-2">
+        <p class="m-0">&copy; 2026/27 Daniel Semmami - Tutti i diritti sono riservati. Vietate la replica e la
+          distribuzione.
+        </p>
+        <p class="m-0"><a href="#">Torna in cima alla pagina</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

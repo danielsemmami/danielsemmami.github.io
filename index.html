@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="it">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Daniel Semmami" />
+  <title>Blog personale</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body class="page-home">
+  <nav class="navbar navbar-expand-md site-nav" aria-label="Navigazione principale">
+    <div class="container">
+      <!-- il logo è una scheda SD fatta solo col css -->
+      <a class="navbar-brand brand" href="index.html" title="Torna alla home">
+        <span class="brand-card" aria-hidden="true">SD</span>Daniel Semmami
+      </a>
+      <!-- checkbox nascosta, è lei che apre il burger (niente js) -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle visually-hidden" aria-label="Menu" />
+      <label for="menu-toggle" class="navbar-toggler burger" title="Apri o chiudi il menu"><span></span><span></span><span></span></label>
+      <div class="collapse navbar-collapse" id="menu">
+        <h2 class="visually-hidden">Accedi alle altre pagine</h2>
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html" title="Pagina iniziale">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html" title="Informazioni su di me">Chi sono</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="university.html" title="Esami e Appunti">Appunti e carriera</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contacts.html" title="Scrivimi un messaggio">Contatti</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <h1>Blog personale <span>Daniel Semmami</span></h1>
+      <p class="subtitle">
+        Informatica, Alma Mater Studiorum - Università di Bologna
+      </p>
+      <div class="portrait">
+        <figure>
+          <img src="img/me1.jpeg" alt="Olimpiadi della matematica" width="350" />
+        </figure>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="presentazione" class="container">
+      <h2>Benvenuti!</h2>
+      <p>
+        All'interno di questo sito personale potrete trovare un po' di
+        informazioni su di me, sulla mia più grande passione e, se siete più
+        acculturati, anche una serie di materiale utile per formarvi e
+        allenarvi su vari contenuti. Troverete inoltre un po' del mio
+        percorso, una galleria di immagini, la tabella dei miei esami e gli
+        appunti dei corsi, scaricabili da chiunque.
+      </p>
+    </section>
+
+    <!-- ogni article è un pannello che si ferma sopra quello prima -->
+    <section id="contenuti" class="container">
+      <p class="cmd">$ ls ~/sito</p>
+      <h2>Cosa trovi nel sito</h2>
+
+      <article>
+        <h3>Chi sono</h3>
+        <p>
+          Un po' di me, cosa faccio nella vita, quali sono le mie passioni e
+          tanto altro.
+        </p>
+        <p><a href="about.html">Vai alla pagina su chi sono</a></p>
+      </article>
+
+      <article>
+        <h3>Materiale dei corsi</h3>
+        <p>
+          Qui trovi tutto il mio percorso universitario attuale, i miei esami
+          sostenuti e tutti gli appunti in formato PDF per intraprendere il
+          corso di laurea al meglio o semplicemente per stimolare la tua
+          curiosità.
+        </p>
+        <p>
+          <a href="university.html">Vai alla pagina sul corso universitario</a>
+        </p>
+      </article>
+
+      <article>
+        <h3>Contatti</h3>
+        <p>Vuoi scrivermi? Qui trovi il modulo per inviarmi un messaggio.</p>
+        <p><a href="contacts.html">Vai alla pagina per contattarmi</a></p>
+      </article>
+    </section>
+
+    <div class="container-fluid band">
+      <div class="row g-4 gx-lg-5">
+        <section id="evidenza" class="col-12 col-lg-8">
+          <p class="cmd">$ git log</p>
+          <h2>In evidenza</h2>
+          <div class="git-log">
+            <article>
+              <h3>Cosa sto preparando attualmente?</h3>
+              <p><time datetime="2026-12-4">4 dicembre 2026</time></p>
+              <p>
+                In questo momento sto aggiornando gli appunti per l'esame di
+                Tecnologie Web.
+              </p>
+            </article>
+
+            <article>
+              <h3>Quali sono i miei obiettivi entro la fine del mese?</h3>
+              <p><time datetime="2026-12-31">31 dicembre 2026</time></p>
+              <p>
+                Conto di pubblicare gli appunti di Tecnologie Web e gli
+                Homework di Metodi Numerici per l'Analisi dei Dati.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section id="passione" class="col-12 col-lg-4">
+          <h2>Le mie passioni in due parole</h2>
+          <dl>
+            <dt>Numeri:</dt>
+            <dd>
+              Conti, forme, trasformazioni, pattern, combinazioni, formalismi.
+            </dd>
+            <dt>Orienteering:</dt>
+            <dd>Mappe, direzioni, gloria.</dd>
+          </dl>
+        </section>
+      </div>
+    </div>
+
+    <aside class="quote blackboard">
+      <h2>Il testo che mi rappresenta</h2>
+      <blockquote>
+        <img src="img/lucifero.png" alt="Copertina di Lucifero" width="180" />
+        <pre>
+            Il dolore era atroce, ne è rimasto un fastidio
+            La spada che mi colpiva mo è grande quanto uno spillo
+            Di una ricchezza infinita ci resta solo lo scrigno
+            Dell'ultima cena c'è rimasto l'appetito
+            Dell'ultima rissa se n'è andato pure il livido
+            Quando un eroe cade, ci resta solo il mito
+            Del regista qualche frame, del poeta mezzo rigo
+            Del filosofo la forma, del musicista un disco
+            Del genio una formula, dell'attentato un video
+            L'ombra di ciò che vivo, la biografia del cattivo
+            Lucifero
+        </pre>
+      </blockquote>
+      <p>&mdash; <cite>Kid Yugi - Francesco Stasi</cite></p>
+    </aside>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4 align-items-center footer-main">
+        <div class="col-12 col-lg-5">
+          <h2>Contatti</h2>
+          <dl class="footer-contacts">
+            <dt>Email</dt>
+            <dd>
+              <a href="mailto:daniel.semmami@studio.unibo.it">daniel.semmami@studio.unibo.it</a>
+            </dd>
+            <dt>Instagram</dt>
+            <dd>
+              <a href="https://www.instagram.com/danielsemmami" target="_blank" rel="noopener">@danielsemmami</a>
+            </dd>
+            <dt>Telegram</dt>
+            <dd>
+              <a href="https://t.me/danielsemmami" target="_blank" rel="noopener">t.me/danielsemmami</a>
+            </dd>
+            <dt>GitHub</dt>
+            <dd>
+              <a href="https://github.com/danielsemmami" target="_blank" rel="noopener">github.com/danielsemmami</a>
+            </dd>
+          </dl>
+        </div>
+        <figure class="col-12 col-lg-7 plot">
+          <svg viewBox="0 0 480 160" role="img" aria-label="Grafico della funzione sin(x)/x">
+            <path class="axis" d="M10 125 H470 M240 10 V150" />
+            <path class="curve" pathLength="1" d="M20 125 C29 129 38 134 48 134 S66 131 75 125 S93 113 102 112 S121 117 130 125 S148 144 158 146 S176 142 185 125 S203 83 213 61 S231 25 240 25 S258 40 268 61 S286 108 295 125 S313 149 322 146 S341 133 350 125 S368 111 378 112 S396 119 405 125 S423 135 432 134 S451 129 460 125" />
+          </svg>
+        </figure>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container d-flex flex-wrap justify-content-between gap-2">
+        <p class="m-0">
+          &copy; 2026/27 Daniel Semmami - Tutti i diritti sono riservati.
+          Vietate la replica e la distribuzione.
+        </p>
+        <p class="m-0"><a href="#">Torna in cima alla pagina</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

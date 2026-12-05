@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Daniel Semmami">
+  <title>Esami e Appunti</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="page-notes">
+  <nav class="navbar navbar-expand-md site-nav" aria-label="Navigazione principale">
+    <div class="container">
+      <a class="navbar-brand brand" href="index.html" title="Torna alla home">
+        <span class="brand-card" aria-hidden="true">SD</span>Daniel Semmami
+      </a>
+      <input type="checkbox" id="menu-toggle" class="menu-toggle visually-hidden" aria-label="Menu">
+      <label for="menu-toggle" class="navbar-toggler burger" title="Apri o chiudi il menu"><span></span><span></span><span></span></label>
+      <div class="collapse navbar-collapse" id="menu">
+        <h2 class="visually-hidden">Accedi alle altre pagine</h2>
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html" title="Pagina iniziale">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html" title="Informazioni su di me">Chi sono</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="university.html" title="Esami e Appunti">Appunti e carriera</a>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="contacts.html" title="Scrivimi un messaggio">Contatti</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <h1>Esami e Appunti</h1>
+      <p class="subtitle">Esami dati, voti e appunti in PDF, liberi per chiunque.</p>
+    </div>
+  </header>
+
+  <main>
+    <section id="corso" class="container">
+      <h2>La mia carriera universitaria</h2>
+
+      <section id="matematica" class="degree">
+        <p class="cmd">$ cd ~/unibo/matematica</p>
+        <h3>Matematica - Codice 6061</h3>
+        <p>Ho frequentato il primo anno del corso di laurea in <strong>Matematica</strong> all'<em>Alma Mater Studiorum
+            -
+            Università di Bologna</em> nel solo AA 2024/25 prima di rinunciare e cambiare corso.
+        </p>
+        <p>Qui sotto vi sono gli esami che ho sostenuto e il materiale disponibile.</p>
+
+        <section id="esamimat">
+          <h4>Esami sostenuti - Matematica</h4>
+          <table>
+            <caption>Esami del primo anno con crediti e valutazione</caption>
+            <thead>
+              <tr>
+                <th scope="col">Esame</th>
+                <th scope="col">Crediti (CFU)</th>
+                <th scope="col">Valutazione</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Analisi Matematica 1A</td>
+                <td>9</td>
+                <td class="grade rejected">24 - Rifiutato</td>
+              </tr>
+              <tr>
+                <td>Aritmetica e Gruppi</td>
+                <td>7</td>
+                <td class="grade rejected">25 - Rifiutato</td>
+              </tr>
+              <tr>
+                <td>Geometria e Algebra Lineare 1</td>
+                <td>9</td>
+                <td class="grade pending">N/D</td>
+              </tr>
+              <tr>
+                <td>Idoneità Lingua Inglese B - 2</td>
+                <td>6</td>
+                <td class="grade passed">Idoneo</td>
+              </tr>
+              <tr>
+                <td>Analisi Matematica 1B</td>
+                <td>6</td>
+                <td class="grade pending">N/D</td>
+              </tr>
+              <tr>
+                <td>Geometria e Algebra Lineare 2</td>
+                <td>6</td>
+                <td class="grade pending">N/D</td>
+              </tr>
+              <tr>
+                <td>I Principi del Moto</td>
+                <td>9</td>
+                <td class="grade pending">N/D</td>
+              </tr>
+              <tr>
+                <td>Informatica</td>
+                <td>8</td>
+                <td class="grade pending">N/D</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <th scope="row">Totale crediti</th>
+                <td colspan="2">60</td>
+              </tr>
+            </tfoot>
+          </table>
+          <p class="credits">CFU ottenuti: <strong>15 su 180</strong> <meter min="0" max="180" value="15">15 su
+              180</meter>
+          </p>
+        </section>
+
+        <section id="appuntimat">
+          <h4>Appunti del corso - Matematica</h4>
+          <p>Gli appunti che ho preso a lezione e il materiale derivante dai corsi sono liberamente consultabili e
+            scaricabili da chiunque visiti il sito.
+          </p>
+          <p class="notebooks-title">Appunti disponibili in PDF</p>
+          <!-- un details per anno, si apre e chiude da solo -->
+          <details class="year" open>
+            <summary>Primo anno</summary>
+            <ul class="row g-3 notebooks list-unstyled">
+              <li class="col-6 col-md-4 col-xl-3">
+                <article class="notebook">
+                  <h5>Analisi Matematica 1A</h5>
+                  <p>Primo semestre</p>
+                  <a href="pdf/Analisi1MAT.pdf#page=1" target="_blank" rel="noopener" title="Apri gli appunti in una nuova scheda">Apri gli appunti<span class="visually-hidden"> di
+                      Analisi Matematica 1A</span></a>
+                </article>
+              </li>
+              <li class="col-6 col-md-4 col-xl-3">
+                <article class="notebook">
+                  <h5>Geometria e Algebra Lineare 1</h5>
+                  <p>Primo semestre</p>
+                  <a href="pdf/GeomMAT.pdf#page=1" target="_blank" rel="noopener" title="Apri gli appunti in una nuova scheda">Apri gli appunti<span class="visually-hidden"> di
+                      Geometria e Algebra Lineare 1</span></a>
+                </article>
+              </li>
+              <li class="col-6 col-md-4 col-xl-3">
+                <article class="notebook">
+                  <h5>Aritmetica e Gruppi</h5>
+                  <p>Primo semestre</p>
+                  <a href="pdf/AlgebraMAT.pdf#page=1" target="_blank" rel="noopener" title="Apri gli appunti in una nuova scheda">Apri gli appunti<span class="visually-hidden"> di
+                      Aritmetica e Gruppi</span></a>
+                </article>
+              </li>
+              <li class="col-6 col-md-4 col-xl-3">
+                <article class="notebook">
+                  <h5>Analisi Matematica 1B</h5>
+                  <p>Secondo semestre</p>
+                  <a href="pdf/Analisi1MAT2.pdf#page=1" target="_blank" rel="noopener" title="Apri gli appunti in una nuova scheda">Apri gli appunti<span class="visually-hidden"> di
+                      Analisi Matematica 1B</span></a>
+                </article>
+              </li>
+              <li class="col-6 col-md-4 col-xl-3">
+                <article class="notebook">
+                  <h5>Geometria e Algebra Lineare 2</h5>
+                  <p>Secondo semestre</p>
+                  <a href="pdf/GeomMAT.pdf#page=1" target="_blank" rel="noopener" title="Apri gli appunti in una nuova scheda">Apri gli appunti<span class="visually-hidden"> di
+                      Geometria e Algebra Lineare 2</span></a>
+                </article>
+              </li>
+              <li class="col-6 col-md-4 col-xl-3">
+                <article class="notebook">
+                  <h5>Principi del Moto</h5>
+                  <p>Secondo semestre</p>
+                  <a href="pdf/PrincipiMAT.pdf#page=1" target="_blank" rel="noopener" title="Apri gli appunti in una nuova scheda">Apri gli appunti<span class="visually-hidden"> di
+                      Principi del Moto</span></a>
+                </article>
+              </li>
+            </ul>
+          </details>
+        </section>
+      </section>
+
+      <section id="informatica" class="degree degree-cs">
+        <p class="cmd">$ cd ~/unibo/informatica</p>
+        <h3 class="has-cursor">Informatica - Codice 6640</h3>
+        <p>Frequento il secondo anno del corso di laurea in <strong>Informatica</strong> all'<em>Alma Mater Studiorum -
+            Università di Bologna</em>.
+        </p>
+        <p>Qui sotto vi sono gli esami che ho sostenuto e il materiale disponibile.</p>
+
+        <section id="esamiinf">
+          <h4>Esami sostenuti - Informatica</h4>
+
+          <details class="year" open>
+            <summary>Primo anno</summary>
+            <table>
+              <caption>Esami del primo anno con crediti e valutazione</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Esame</th>
+                  <th scope="col">Crediti (CFU)</th>
+                  <th scope="col">Valutazione</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Architettura degli Elaboratori</td>
+                  <td>6</td>
+                  <td class="grade cum-laude">30L</td>
+                </tr>
+                <tr>
+                  <td>Idoneità Lingua Inglese B - 2</td>
+                  <td>6</td>
+                  <td class="grade passed">Idoneo</td>
+                </tr>
+                <tr>
+                  <td>Logica per l'Informatica</td>
+                  <td>6</td>
+                  <td class="grade cum-laude">30L</td>
+                </tr>
+                <tr>
+                  <td>Programmazione</td>
+                  <td>12</td>
+                  <td class="grade cum-laude">30L</td>
+                </tr>
+                <tr>
+                  <td>Algebra e Geometria</td>
+                  <td>6</td>
+                  <td class="grade cum-laude">30L</td>
+                </tr>
+                <tr>
+                  <td>Algoritmi e Strutture di Dati</td>
+                  <td>12</td>
+                  <td class="grade pending">N/D</td>
+                </tr>
+                <tr>
+                  <td>Analisi Matematica</td>
+                  <td>12</td>
+                  <td class="grade cum-laude">30L</td>
+                </tr>
+              </tbody>
+              <tfoot>
+                <tr>
+                  <th scope="row">Crediti del primo anno</th>
+                  <td colspan="2">60</td>
+                </tr>
+              </tfoot>
+            </table>
+          </details>
+
+          <details class="year" open>
+            <summary>Secondo anno</summary>
+            <table>
+              <caption>Esami del secondo anno con crediti e valutazione</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Esame</th>
+                  <th scope="col">Crediti (CFU)</th>
+                  <th scope="col">Valutazione</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Metodi Numerici per l'Analisi dei Dati</td>
+                  <td>6</td>
+                  <td class="grade pending">N/D</td>
+                </tr>
+                <tr>
+                  <td>Tecnologie Web</td>
+                  <td>9</td>
+                  <td class="grade pending">N/D</td>
+                </tr>
+                <tr>
+                  <td>Calcolo delle Probabilità e Statistica</td>
+                  <td>6</td>
+                  <td class="grade pending">N/D</td>
+                </tr>
+                <tr>
+                  <td>Ottimizzazione Combinatoria</td>
+                  <td>6</td>
+                  <td class="grade pending">N/D</td>
+                </tr>
+                <tr>
+                  <td>Linguaggi di Programmazione</td>
+                  <td>12</td>
+                  <td class="grade pending">N/D</td>
+                </tr>
+                <tr>
+                  <td>Reti di Calcolatori</td>
+                  <td>12</td>
+                  <td class="grade pending">N/D</td>
+                </tr>
+                <tr>
+                  <td>Sistemi Operativi</td>
+                  <td>12</td>
+                  <td class="grade pending">N/D</td>
+                </tr>
+              </tbody>
+              <tfoot>
+                <tr>
+                  <th scope="row">Crediti del secondo anno</th>
+                  <td colspan="2">63</td>
+                </tr>
+              </tfoot>
+            </table>
+          </details>
+
+          <p class="credits">CFU ottenuti: <strong>48 su 180</strong>
+            <meter min="0" max="180" value="48">48 su 180</meter>
+          </p>
+        </section>
+
+        <section id="appuntiinf">
+          <h4>Appunti del corso - Informatica</h4>
+          <p>Gli appunti che ho preso a lezione sono liberamente consultabili e scaricabili da chiunque visiti il sito.
+          </p>
+          <p class="notebooks-title">Appunti disponibili in PDF</p>
+          <details class="year" open>
+            <summary>Primo anno</summary>
+            <ul class="row g-3 notebooks list-unstyled">
+              <li class="col-6 col-md-4 col-xl-3">
+                <article class="notebook">
+                  <h5>Analisi Matematica (Modulo I)</h5>
+                  <p>Primo semestre</p>
+                  <a href="pdf/Analisi1.pdf#page=1" target="_blank" rel="noopener" title="Apri gli appunti in una nuova scheda">Apri gli appunti<span class="visually-hidden"> di
+                      Analisi Matematica (Modulo I)</span></a>
+                </article>
+              </li>
+              <li class="col-6 col-md-4 col-xl-3">
+                <article class="notebook">
+                  <h5>Architettura degli Elaboratori</h5>
+                  <p>Primo semestre</p>
+                  <a href="pdf/Architettura.pdf#page=1" target="_blank" rel="noopener" title="Apri gli appunti in una nuova scheda">Apri gli appunti<span class="visually-hidden"> di
+                      Architettura degli Elaboratori</span></a>
+                </article>
+              </li>
+              <li class="col-6 col-md-4 col-xl-3">
+                <article class="notebook">
+                  <h5>Logica per l'Informatica</h5>
+                  <p>Primo semestre</p>
+                  <a href="pdf/Logica.pdf#page=1" target="_blank" rel="noopener" title="Apri gli appunti in una nuova scheda">Apri gli appunti<span class="visually-hidden"> di
+                      Logica per l'Informatica</span></a>
+                </article>
+              </li>
+              <li class="col-6 col-md-4 col-xl-3">
+                <article class="notebook">
+                  <h5>Programmazione (Progetto)</h5>
+                  <p>Primo semestre</p>
+                  <a href="pdf/Programmazione.pdf#page=1" target="_blank" rel="noopener" title="Apri gli appunti in una nuova scheda">Apri gli appunti<span class="visually-hidden"> di
+                      Programmazione (Progetto)</span></a>
+                </article>
+              </li>
+              <li class="col-6 col-md-4 col-xl-3">
+                <article class="notebook">
+                  <h5>Algebra Lineare e Geometria</h5>
+                  <p>Secondo semestre</p>
+                  <a href="pdf/Algebra.pdf#page=1" target="_blank" rel="noopener" title="Apri gli appunti in una nuova scheda">Apri gli appunti<span class="visually-hidden"> di
+                      Algebra Lineare e Geometria</span></a>
+                </article>
+              </li>
+              <li class="col-6 col-md-4 col-xl-3">
+                <article class="notebook">
+                  <h5>Algoritmi e Strutture di Dati</h5>
+                  <p>Secondo semestre</p>
+                  <a href="pdf/Algoritmi.pdf#page=1" target="_blank" rel="noopener" title="Apri gli appunti in una nuova scheda">Apri gli appunti<span class="visually-hidden"> di
+                      Algoritmi e Strutture di Dati</span></a>
+                </article>
+              </li>
+              <li class="col-6 col-md-4 col-xl-3">
+                <article class="notebook">
+                  <h5>Analisi Matematica (Modulo II)</h5>
+                  <p>Secondo semestre</p>
+                  <a href="pdf/Analisi2.pdf#page=1" target="_blank" rel="noopener" title="Apri gli appunti in una nuova scheda">Apri gli appunti<span class="visually-hidden"> di
+                      Analisi Matematica (Modulo II)</span></a>
+                </article>
+              </li>
+            </ul>
+          </details>
+          <details class="year" open>
+            <summary>Secondo anno</summary>
+            <ul class="row g-3 notebooks list-unstyled">
+              <li class="col-6 col-md-4 col-xl-3">
+                <article class="notebook">
+                  <h5>Metodi Numerici per l'Analisi dei Dati
+                  </h5>
+                  <p>Primo semestre</p>
+                  <a href="pdf/MNpAdD.pdf#page=1" target="_blank" rel="noopener" title="Apri gli appunti in una nuova scheda">Apri gli appunti<span class="visually-hidden"> di
+                      Metodi Numerici per l'Analisi dei Dati</span></a>
+                </article>
+              </li>
+              <li class="col-6 col-md-4 col-xl-3">
+                <article class="notebook">
+                  <h5>Tecnologie Web
+                  </h5>
+                  <p>Primo semestre</p>
+                  <a href="pdf/TecWeb.pdf#page=1" target="_blank" rel="noopener" title="Apri gli appunti in una nuova scheda">Apri gli appunti<span class="visually-hidden"> di
+                      Tecnologie Web
+                    </span></a>
+                </article>
+              </li>
+            </ul>
+          </details>
+
+          <h5>Anteprima</h5>
+          <details>
+            <summary>Ecco un piccolo esempio di come sono fatti gli appunti</summary>
+            <object data="pdf/Analisi1.pdf#page=1" type="application/pdf" width="600" height="400">
+              <p>Il tuo browser non supporta la visualizzazione dei PDF. <a href="pdf/Analisi1.pdf">Clicca qui per
+                  scaricarlo.</a>
+              </p>
+            </object>
+          </details>
+        </section>
+      </section>
+      <section id="disclaimer">
+        <h3>Perché scrivo questi appunti</h3>
+        <p>Sono fermamente convinto che tutti debbano avere la possibilità di capire al meglio argomenti non facili,
+          anche tra impegni, lavoro e difficoltà da fuori sede.</p>
+        <p>Scrivo gli appunti per me, per capire meglio, per aiutarmi a studiare e per scegliere lo stile e le parole
+          che più mi aiutano a ricordare e collegare, inserendo anche diverse curiosità o ciò che spesso non è facile
+          capire dal corso.</p>
+        <p>Ci perdo più tempo del dovuto per renderli formalmente pubblicabili, è vero, ma non lo faccio per
+          riconoscimento: non voglio essere lodato o visto come un eroe del corso. Voglio dare a tutti la possibilità
+          di diventare molto bravi e di imparare in maniera efficiente ciò che viene trattato.</p>
+        <p>Ho deciso di non venderli e di pubblicarli gratuitamente per una questione morale, perché anch'io avrei
+          voluto una figura del genere nei momenti di difficoltà, soprattutto perché non siamo tutti capaci da subito
+          di gestire il lavoro che c'è dietro.</p>
+        <p>Non li tengo privati perché non voglio diventare più bravo e prendere voti più alti in maniera egoista,
+          nascondendo agli altri quello che so e tutto il materiale che produco. Voglio diventare più bravo perché ho
+          lavorato tanto e mi sono messo in gioco, dando sempre qualcosa in più.</p>
+        <p class="signature">DS</p>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4 align-items-center footer-main">
+        <div class="col-12 col-lg-5">
+          <h2>Contatti</h2>
+          <dl class="footer-contacts">
+            <dt>Email</dt>
+            <dd><a href="mailto:daniel.semmami@studio.unibo.it">daniel.semmami@studio.unibo.it</a></dd>
+            <dt>Instagram</dt>
+            <dd><a href="https://www.instagram.com/danielsemmami" target="_blank" rel="noopener">@danielsemmami</a></dd>
+            <dt>Telegram</dt>
+            <dd><a href="https://t.me/danielsemmami" target="_blank" rel="noopener">t.me/danielsemmami</a></dd>
+            <dt>GitHub</dt>
+            <dd><a href="https://github.com/danielsemmami" target="_blank" rel="noopener">github.com/danielsemmami</a>
+            </dd>
+          </dl>
+        </div>
+        <figure class="col-12 col-lg-7 plot">
+          <svg viewBox="0 0 480 160" role="img" aria-label="Grafico della funzione sin(x)/x">
+            <path class="axis" d="M10 125 H470 M240 10 V150" />
+            <path class="curve" pathLength="1" d="M20 125 C29 129 38 134 48 134 S66 131 75 125 S93 113 102 112 S121 117 130 125 S148 144 158 146 S176 142 185 125 S203 83 213 61 S231 25 240 25 S258 40 268 61 S286 108 295 125 S313 149 322 146 S341 133 350 125 S368 111 378 112 S396 119 405 125 S423 135 432 134 S451 129 460 125" />
+          </svg>
+        </figure>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container d-flex flex-wrap justify-content-between gap-2">
+        <p class="m-0">&copy; 2026/27 Daniel Semmami - Tutti i diritti sono riservati. Vietate la replica e la
+          distribuzione.
+        </p>
+        <p class="m-0"><a href="#">Torna in cima alla pagina</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
